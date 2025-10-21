@@ -1,0 +1,33 @@
+.moon::before {
+    content: "";
+    background: #fff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    z-index: -1;
+    animation: glowMove 20.s linear infinite alternate;
+    opacity: 0.9;
+}
+
+@keyframes glowMove {
+    0% {
+        transform: translateX(40px) scale(0);
+        box-shadow: none;
+    }
+    50% {
+        transform: translate(0px, 0px) scale(1.02);
+        box-shadow:
+            0 0 2px #fff,
+            0 0 60px #fff,
+            0 0 100px #fff,
+            0 0 160px #fff; 
+    }
+    100% {
+        transform: translateX(-0px) scale(0.9);
+        box-shadow: none;
+    }
+}
